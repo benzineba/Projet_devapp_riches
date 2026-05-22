@@ -1,0 +1,25 @@
+import { Film } from '../shared/models/film';
+
+export const FILMS: Film[] = [
+  {
+    id: '1',
+    nom: 'Mission Impossible 2',
+    description:
+      "Sorti en 2000. L'agent secret Ethan Hunt recrute deux assistants, Luther Strickell et Billy Baird, ainsi qu'une cambrioleuse de charme, Nyah Hall, en vue d'une mission de la plus haute importance.",
+    descVisible: false
+  },
+  {
+    id: '2',
+    nom: 'Mission Impossible Ghost Protocol',
+    description:
+      "Sorti en 2011. Quand l'agence du FMI est impliquée dans un complot terroriste et est dissoute, Ethan et son équipe doivent laver les soupçons qui pèsent sur elle.",
+    descVisible: false
+  },
+  {
+    id: '3',
+    nom: 'Mission Impossible Fallout',
+    description:
+      "Sorti en 2018. Ethan Hunt, accompagné de son équipe de l'IMF (Impossible Mission Force) et de quelques fidèles alliés, est lancé dans une course contre la montre suite au terrible échec d'une mission.",
+    descVisible: false
+  }
+];
